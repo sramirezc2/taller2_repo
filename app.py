@@ -95,7 +95,7 @@ def plot_series(data, initial_date, proy):
 
 def description_card():
     """
-    :return: A Div containing dashboard title & descriptions.
+    :return: A Div containing dashboard title & descriptions. Ajuste extra
     """
     return html.Div(
         id="description-card",
